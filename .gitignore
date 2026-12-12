@@ -1,0 +1,17 @@
+# python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# editors and os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# isaac lab output: big, lives on the machine
+logs/
+outputs/
+*.pt
+*.pth

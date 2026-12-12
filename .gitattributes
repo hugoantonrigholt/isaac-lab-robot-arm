@@ -1,0 +1,6 @@
+# same line endings on windows and ubuntu, so git doesn't show every file as changed
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.docx binary
+*.png binary
+*.mp4 binary
