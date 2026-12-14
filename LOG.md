@@ -14,11 +14,11 @@ Next:
 ---
 
 ## 2026-12-14 · Isaac Lab works, Cartpole trains
-Did: installed Isaac Lab 3.0.0 with Newton, without Isaac Sim. Trained Cartpole, watched it in the viewer and tested it separately. Steps, problems and versions are in [`setup/`](setup/README.md).
+Did: installed Isaac Lab 3.0.0 with Newton, without Isaac Sim. Trained Cartpole, watched it in the viewer and tested it separately. Steps, versions and the test script are in [`setup/`](setup/README.md). Downloaded NVIDIA's robot arm project for later.
 Saw: 4,096 robots trained in 37 seconds with 355 MiB of GPU memory. Mean reward 4.93. On 256 new starts every pole ended within 0.4° of upright, without any force they all fell. `success_rate` in the log does not check the pole, only that the cart stays on the track.
 Decided: nothing new.
 Stuck on: nothing.
-Next: make the course project (`isaac_lab_tutorial`) and start experiment 1, prediction first.
+Next: fill in how the Ubuntu installation went in `setup/README.md`. Make the course's Cartpole project (`isaac_lab_tutorial`) and start experiment 1, prediction first.
 
 ## 2026-12-14 · Ubuntu installed
 Did: installed Ubuntu 24.04 next to Windows. Put the whole plan in `PROJECT.md`.
