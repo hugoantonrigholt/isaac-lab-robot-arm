@@ -111,6 +111,7 @@ The course trains the arm with 4,096 robots at once. How many fit on 8 GB is exp
 | Training takes too long | Time one full training of the arm in step 4, make the task smaller if needed. Experiment 6 needs three trainings |
 | The robot finds a trick that gives reward without doing the task | Watch videos, test success separately |
 | The arm never finds the hole by itself, because there are no saved start positions for an own part | Teach it in steps: pick up and hold first, then put it in. Idea, not tested: make the part the same size as the vial and put the hole where a rack hole is, so the saved start positions of the course may still work |
+| The part moves less in the final test than it already did in training. In the course the vial starts anywhere in an area of about 5 by 8 cm | Fix one exact place as 0 cm and keep the training starts close to it, before building the test |
 | The course's own test needs 1,024 robots at once | Check in experiment 4 if that fits on 8 GB |
 
 ## Sources
