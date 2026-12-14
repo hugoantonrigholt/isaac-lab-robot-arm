@@ -1,25 +1,19 @@
 # Robot arm task in Isaac Lab
 
-A robot arm task built in NVIDIA Isaac Lab, and an arm trained on it with reinforcement learning. The arm learns in simulation by trying the task many times.
+A simulated robot arm learns to pick up a round part and put it in a hole, with reinforcement learning in NVIDIA Isaac Lab. Then the part is moved a little further each time, to find out where the arm fails.
 
-**Main question:** how does a robot arm learn a task in simulation, and what does it take to build and judge such a task?
+**Main question:** how does a robot arm learn an assembly task in simulation, and what does it take to build and judge such a task?
 
 ## What's here
 
 | Path | What |
 |---|---|
+| [`PROJECT.md`](PROJECT.md) | Goal, steps, requirements, decisions and sources |
+| [`LOG.md`](LOG.md) | What happened, newest on top |
 | [`experiments/`](experiments/README.md) | Six small experiments, each with a prediction, a result and an explanation |
+| [`setup/`](setup/README.md) | How the machine is set up, and what went wrong |
 
-The arm task gets its own folder once it is designed. The first idea is an arm that takes a vial out of a rack.
-
-## Steps
-
-1. Reinforcement learning basics and Cartpole
-2. Train a robot arm on an existing task
-3. Design and build a new task
-4. Train on it and test how well it works
-
-The first two steps follow NVIDIA's course [Getting Started With Isaac Lab](https://docs.nvidia.com/learning/physical-ai/getting-started-with-isaac-lab/latest/index.html).
+The arm task gets its own folder once it is built.
 
 ## Setup
 
