@@ -13,6 +13,13 @@ Next:
 
 ---
 
+## 2026-12-14 · first course lesson
+Did: answered the question of Robot Learning Fundamentals 1, about a programmed and a learned robot arm.
+Saw: training only changes the numbers inside the policy. The reward, the observations and the actions stay the same. After training the policy is normally fixed, so it only works reliably close to what it practised. That is what moving the part 1 to 5 cm will test.
+Decided: nothing new.
+Stuck on: nothing.
+Next: Robot Learning Fundamentals 2, then experiment 1, prediction first. The Ubuntu installation row in `setup/README.md` is still empty.
+
 ## 2026-12-14 · Isaac Lab works, Cartpole trains
 Did: installed Isaac Lab 3.0.0 with Newton, without Isaac Sim. Trained Cartpole, watched it in the viewer and tested it separately. Steps, versions and the test script are in [`setup/`](setup/README.md). Downloaded NVIDIA's robot arm project for later.
 Saw: 4,096 robots trained in 37 seconds with 355 MiB of GPU memory. Mean reward 4.93. On 256 new starts every pole ended within 0.4° of upright, without any force they all fell. `success_rate` in the log does not check the pole, only that the cart stays on the track.
