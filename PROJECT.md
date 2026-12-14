@@ -29,7 +29,7 @@ Each step answers a question that the next one needs.
 
 | Step | Lessons | Why |
 |---|---|---|
-| 2 | Robot Learning Fundamentals 2, 4 and 6, then Isaac Lab Basics | What a reward is and how to judge a trained robot, before training one |
+| 2 | Robot Learning Fundamentals 1 to 9, then Isaac Lab Basics 1 to 7 | What a reward is and how to judge a trained robot, before training one |
 | 3 | Train a Robot Arm 1 to 4 | Build the scene with the arm, the vial and the rack |
 | 4 | Train a Robot Arm 5, and 7 about repeating experiments. Read Train a Microduck 7 | Train the arm. The Microduck lesson shows what happens when one part of the reward is left out |
 | 5 and 6 | None | The own task |
