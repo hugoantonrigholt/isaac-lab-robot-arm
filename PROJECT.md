@@ -25,6 +25,19 @@ Each step answers a question that the next one needs.
 | 5. Pick up and hold | Can the arm hold the part above the hole? | Own scene and test work, and the arm holds the part |
 | 6. Put it in and find the limit | How far can the part be moved? | Experiment 6: three trainings, six distances |
 
+### What to follow from the course
+
+| Step | Lessons | Why |
+|---|---|---|
+| 2 | Robot Learning Fundamentals 2, 4 and 6, then Isaac Lab Basics | What a reward is and how to judge a trained robot, before training one |
+| 3 | Train a Robot Arm 1 to 4 | Build the scene with the arm, the vial and the rack |
+| 4 | Train a Robot Arm 5, and 7 about repeating experiments. Read Train a Microduck 7 | Train the arm. The Microduck lesson shows what happens when one part of the reward is left out |
+| 5 and 6 | None | The own task |
+
+Not needed: Train a Robot Arm 6, because it uses a camera, and building the Microduck.
+
+In step 5 the test is made first, then the part and the hole, then the training.
+
 If the own part and hole do not work in the simulation, the fallback is the vial and rack from the course, with one chosen opening.
 
 ## Requirements
@@ -95,9 +108,10 @@ The course trains the arm with 4,096 robots at once. How many fit on 8 GB is exp
 
 | Risk | What to do |
 |---|---|
-| Training takes too long | Measure one training early, make the task smaller |
+| Training takes too long | Time one full training of the arm in step 4, make the task smaller if needed. Experiment 6 needs three trainings |
 | The robot finds a trick that gives reward without doing the task | Watch videos, test success separately |
-| The arm never finds the hole by itself, because there are no saved start positions for an own part | Teach it in steps: pick up and hold first, then put it in |
+| The arm never finds the hole by itself, because there are no saved start positions for an own part | Teach it in steps: pick up and hold first, then put it in. Idea, not tested: make the part the same size as the vial and put the hole where a rack hole is, so the saved start positions of the course may still work |
+| The course's own test needs 1,024 robots at once | Check in experiment 4 if that fits on 8 GB |
 
 ## Sources
 
