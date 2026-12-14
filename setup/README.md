@@ -63,5 +63,5 @@ One row per step that mattered, also when nothing went wrong.
 | uv | Not found in a terminal that was already open | The installer changes the PATH for new terminals | Open a new terminal | Seconds |
 | Isaac Lab packages | Installed without errors | | None needed | 2 minutes |
 | Moving the IsaacLab folder | The environment was made again after the move | It stores full paths | Delete `.venv` and run `uv sync --locked` again. The downloads are kept | Seconds |
-| git-lfs | Not installed. Some pictures in Isaac Lab's docs are missing | They are stored with git-lfs | None needed for training | |
+| git-lfs | Not installed. Some pictures in Isaac Lab's docs are missing | They are stored with git-lfs | Not needed for Cartpole. The robot arm course does need it: `sudo apt install git-lfs` | |
 | Viewer | Warning once during `play`: CUDA/OpenGL interoperability is not available. It still works | Probably the two GPUs: the desktop runs on the AMD one, the simulation on the NVIDIA one | None needed | |
