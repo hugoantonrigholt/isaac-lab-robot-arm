@@ -13,6 +13,13 @@ Next:
 
 ---
 
+## 2026-12-18 · ready to work without internet
+Did: downloaded everything the course's commands need, and tested it with the network off: Cartpole trains and the course's arm runs. Every experiment now has its own folder with the template.
+Saw: Isaac Lab keeps the scene files it downloads (ground plane, robots) in `/tmp`, which Ubuntu empties at every boot. Without a fix every run after a reboot downloads them again. The extra for RTX recording, `ovrtx`, is a 2.3 GB download.
+Decided: the scene files are kept in `~/.cache/isaaclab-assets`, and a line in `~/.bashrc` links `/tmp/https` to it.
+Stuck on: nothing.
+Next: Robot Learning Fundamentals 2, then on to experiment 1, prediction first.
+
 ## 2026-12-14 · first course lesson
 Did: answered the question of Robot Learning Fundamentals 1, about a programmed and a learned robot arm.
 Saw: training only changes the numbers inside the policy. The reward, the observations and the actions stay the same. After training the policy is normally fixed, so it only works reliably close to what it practised. That is what moving the part 1 to 5 cm will test.
